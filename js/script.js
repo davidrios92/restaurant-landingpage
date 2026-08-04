@@ -42,11 +42,13 @@ const HOURS = {
 };
 
 function updateOpenStatus() {
+  const statusEl = document.getElementById('open-status');
+  if (!statusEl) return;
+
   const now = new Date();
   const day = now.getDay();
   const minutes = now.getHours() * 60 + now.getMinutes();
   const range = HOURS[day];
-  const statusEl = document.getElementById('open-status');
   const isOpen = range && minutes >= range[0] && minutes < range[1];
 
   statusEl.textContent = isOpen ? '🟢 Aberto agora' : '🔴 Fechado no momento';
@@ -65,14 +67,17 @@ setInterval(updateOpenStatus, 60 * 1000);
 // Festival À Brasileira: 14–16 jul 2026 (horário de Brasília, UTC-3)
 const festivalEnd = new Date('2026-07-16T23:59:59-03:00').getTime();
 const countdownEl = document.getElementById('countdown');
+let countdownTimer = null;
 
 function updateCountdown() {
+  if (!countdownEl) return;
+
   const now = Date.now();
   const diff = festivalEnd - now;
 
   if (diff <= 0) {
     countdownEl.innerHTML = '<span style="font-size:0.95rem;color:var(--text-muted)">Festival encerrado — fique de olho nas próximas edições!</span>';
-    clearInterval(countdownTimer);
+    if (countdownTimer) clearInterval(countdownTimer);
     return;
   }
 
@@ -87,7 +92,7 @@ function updateCountdown() {
   document.getElementById('cd-sec').textContent = String(secs).padStart(2, '0');
 }
 updateCountdown();
-const countdownTimer = setInterval(updateCountdown, 1000);
+if (countdownEl) countdownTimer = setInterval(updateCountdown, 1000);
 
 // ===== Header shrink on scroll =====
 const header = document.getElementById('header');

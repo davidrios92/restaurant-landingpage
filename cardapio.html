@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cardápio Completo | À Brasileira Churrasco e Cerveja</title>
+<meta name="description" content="Cardápio completo da À Brasileira Churrasco e Cerveja: almoço executivo, carnes e tábuas, feijoada, porções, festival, hambúrguer e bebidas.">
+<meta name="theme-color" content="#150c08">
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<header class="site-header" id="header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <svg class="brand-icon" viewBox="0 0 64 64" aria-hidden="true">
+        <path fill="#ff6b35" d="M32 6c-2 8-12 12-12 24a14 14 0 0 0 28 0c0-6-4-9-4-9s1 6-3 8c2-6-1-10-3-13-1 4-4 6-4 10-3-2-4-6-4-10-3 3-6 7-6 13-3-3-4-7-4-11 3-2 8-6 12-12z"/>
+        <path fill="#f4b942" d="M32 26c-1 4-5 6-5 11a6 6 0 0 0 12 0c0-3-2-4-2-4s.5 3-1.5 4c1-3-.5-5-1.5-6.5-.5 2-2 3-2 5-1.5-1-2-3-2-5-1.5 1.5-3 3.5-3 6-1.5-1.5-2-3.5-2-5.5 1.5-1 4-3 7-5z"/>
+      </svg>
+      <span class="logo">À BRASILEIRA<span>Churrasco &amp; Cerveja</span></span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="index.html">Início</a>
+      <a href="index.html#festival">Festival</a>
+      <a href="index.html#depoimentos">Avaliações</a>
+      <a href="index.html#local">Local</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="tel:+5513981247161" class="btn-ghost header-phone">📞 (13) 98124-7161</a>
+      <a href="https://wa.me/5513981247161?text=Ol%C3%A1!%20Gostaria%20de%20reservar%20uma%20mesa%20na%20%C3%80%20Brasileira." target="_blank" rel="noopener" class="btn btn-primary">Reservar</a>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main class="menu-page">
+  <div class="container">
+    <a href="index.html" class="menu-back">← Voltar para o site</a>
+    <span class="eyebrow">Cardápio completo</span>
+    <h1 class="menu-title">Tudo o que a gente serve</h1>
+    <p class="section-lead">Navegue pelas categorias abaixo. Itens com <span class="star">★</span> são os favoritos da casa.</p>
+
+    <div class="menu-tabs" id="menu-tabs">
+      <button class="menu-tab active" data-target="almoco">Almoço Executivo</button>
+      <button class="menu-tab" data-target="carnes">Carnes &amp; Tábuas</button>
+      <button class="menu-tab" data-target="feijoada">Feijoada &amp; À La Carte</button>
+      <button class="menu-tab" data-target="porcoes">Porções &amp; Entradas</button>
+      <button class="menu-tab" data-target="festival-menu">Festival</button>
+      <button class="menu-tab" data-target="hamburguer">Hambúrguer</button>
+      <button class="menu-tab" data-target="bebidas">Bebidas</button>
+    </div>
+
+    <!-- ALMOÇO EXECUTIVO -->
+    <section class="menu-panel active" id="almoco">
+      <p class="menu-panel-note">De quarta a sexta, no almoço. Pratos completos com acompanhamentos e cortesia de sobremesa ou café.</p>
+      <div class="menu-items">
+        <div class="menu-item"><h3>Picanha</h3><p>Arroz branco, feijão e fritas</p></div>
+        <div class="menu-item"><h3>Ancho</h3><p>Arroz branco, feijão e fritas</p></div>
+        <div class="menu-item"><h3>Filé de Frango Empanado</h3><p>Arroz branco, creme de milho e fritas</p></div>
+        <div class="menu-item"><h3>Strogonoff de Carne</h3><p>Arroz branco e fritas</p></div>
+        <div class="menu-item"><h3>Espeto Duplo</h3><p>Arroz branco, feijão e fritas</p></div>
+        <div class="menu-item"><h3>Filé de Frango Grelhado</h3><p>Arroz branco, feijão e fritas</p></div>
+        <div class="menu-item"><h3>Filé de Peixe Empanado</h3><p>Arroz branco, feijão e fritas</p></div>
+        <div class="menu-item"><h3>Strogonoff de Frango</h3><p>Arroz branco e fritas</p></div>
+        <div class="menu-item"><h3>Sobrecoxa Assada</h3><p>Arroz branco, creme de milho e fritas</p></div>
+        <div class="menu-item"><h3>Espaguete ao Molho Sugo</h3><p>Acompanhado de sobrecoxa assada</p></div>
+      </div>
+    </section>
+
+    <!-- CARNES E TÁBUAS -->
+    <section class="menu-panel" id="carnes">
+      <p class="menu-panel-note">Acompanha arroz, vinagrete e farofa</p>
+      <h4 class="menu-subgroup">Carnes no ferro</h4>
+      <div class="menu-items">
+        <div class="menu-item"><h3>Picanha no Ferro</h3><p>650g de picanha com 2 pães de alho</p></div>
+        <div class="menu-item is-fav"><h3><span class="star">★</span>Ancho no Ferro</h3><p>650g de ancho com 2 pães de alho</p></div>
+        <div class="menu-item is-fav"><h3><span class="star">★</span>Fraldinha</h3><p>450g de fraldinha com 2 pães de alho</p></div>
+        <div class="menu-item"><h3>Bananinha</h3><p>400g de bananinha com mandioca</p></div>
+        <div class="menu-item"><h3>Cupim no Ferro</h3><p>500g de cupim com mandioca</p></div>
+        <div class="menu-item"><h3>Assado de Tira</h3><p>400g de assado de tira com mandioca</p></div>
+        <div class="menu-item"><h3>Diafragma</h3><p>400g de diafragma com mandioca</p></div>
+        <div class="menu-item"><h3>T-Bone</h3><p>500g de T-bone com mandioca</p></div>
+        <div class="menu-item"><h3>Short Rib</h3><p>500g de short rib com mandioca</p></div>
+      </div>
+      <h4 class="menu-subgroup">Tábuas para compartilhar</h4>
+      <div class="menu-items">
+        <div class="menu-item is-fav"><h3><span class="star">★</span>Tábua do Chef</h3><p>500g de picanha, 500g de ancho, 2 coalho, 2 mussarela, mandioca</p></div>
+        <div class="menu-item"><h3>Tábua Brasília</h3><p>400g de linguiça argola, 400g de ancho, 2 coalhos, 2 mussarela, legumes grelhados</p></div>
+        <div class="menu-item"><h3>Tábua São Paulo</h3><p>Espetos: 2 bovino, 2 frango, 2 linguiça, 2 coalho, 2 pães de alho</p></div>
+        <div class="menu-item is-fav"><h3><span class="star">★</span>Tábua Floripa</h3><p>500g picanha, 400g linguiça argola, 2 mussarela, mandioca</p></div>
+        <div class="menu-item"><h3>Tábua Pernambucana</h3><p>500g ancho, 2 coalho, feijão fradinho e mandioca</p></div>
+      </div>
+    </section>
+
+    <!-- FEIJOADA & À LA CARTE -->
+    <section class="menu-panel" id="feijoada">
+      <div class="menu-items">
+        <div class="menu-item"><h3>Feijoada Individual</h3></div>
+        <div class="menu-item"><h3>Feijoada para 2 Pessoas</h3></div>
+        <div class="menu-item"><h3>Feijoada para 3 Pessoas</h3></div>
+        <div class="menu-item is-fav"><h3><span class="star">★</span>Parmegiana de Mignon</h3><p>Acompanha arroz e fritas</p></div>
+        <div class="menu-item"><h3>Parmegiana de Frango</h3><p>Acompanha arroz e fritas</p></div>
+        <div class="menu-item"><h3>Mignon ao Molho Madeira</h3><p>Acompanha arroz e fritas</p></div>
+        <div class="menu-item is-fav"><h3><span class="star">★</span>Strogonoff de Mignon</h3><p>Acompanha arroz e fritas</p></div>
+        <div class="menu-item"><h3>Strogonoff de Frango</h3><p>Acompanha arroz e fritas</p></div>
+        <div class="menu-item"><h3>Filé de Peixe ao Molho de Camarão</h3><p>Acompanha arroz e batata sauté</p></div>
+        <div class="menu-item"><h3>Meca ao Molho de Camarão</h3><p>Acompanha arroz e batata sauté</p></div>
+      </div>
+    </section>
+
+    <!-- PORÇÕES E ENTRADAS -->
+    <section class="menu-panel" id="porcoes">
+      <div class="menu-items">
+        <div class="menu-item"><h3>Fatia de Picanha</h3><p>200g de picanha, acompanha pão de alho</p></div>
+        <div class="menu-item"><h3>Fatia de Ancho</h3><p>200g de ancho, acompanha pão de alho</p></div>
+        <div class="menu-item"><h3>Fatia de Cupim</h3><p>200g de cupim, acompanha pão de alho</p></div>
+        <div class="menu-item"><h3>Bananinha</h3><p>200g de bananinha, acompanha pão de alho</p></div>
+        <div class="menu-item"><h3>Assado de Tira</h3><p>200g de assado de tira, acompanha pão de alho</p></div>
+        <div class="menu-item is-fav"><h3><span class="star">★</span>Chapa Quente</h3><p>Acompanha arroz e fritas</p></div>
+        <div class="menu-item is-fav"><h3><span class="star">★</span>Isca de Frango</h3><p>Acompanha arroz e fritas</p></div>
+        <div class="menu-item"><h3>Linguiça Argola</h3><p>Acompanha arroz e batata sauté</p></div>
+        <div class="menu-item"><h3>Polenta Frita</h3><p>Acompanha arroz e batata sauté</p></div>
+        <div class="menu-item"><h3>Torresmo do Rei</h3></div>
+        <div class="menu-item is-fav"><h3><span class="star">★</span>Fritas Grande</h3></div>
+        <div class="menu-item"><h3>Bolinho de Carne</h3></div>
+        <div class="menu-item"><h3>Fritas Média</h3></div>
+        <div class="menu-item"><h3>Fritas Texas</h3></div>
+        <div class="menu-item"><h3>Batata Chips</h3></div>
+        <div class="menu-item"><h3>Coxinha Invertida</h3></div>
+        <div class="menu-item"><h3>Pão de Alho da Casa</h3></div>
+      </div>
+    </section>
+
+    <!-- FESTIVAL -->
+    <section class="menu-panel" id="festival-menu">
+      <p class="menu-panel-note">Disponível durante o Festival À Brasileira — petiscos, espetos e cortes nobres a partir de R$ 99,00 por pessoa.</p>
+      <h4 class="menu-subgroup">Carnes na parrilla</h4>
+      <div class="menu-items menu-items-compact">
+        <div class="menu-item"><h3>Fraldinha</h3></div>
+        <div class="menu-item"><h3>Cupim</h3></div>
+        <div class="menu-item"><h3>Ancho</h3></div>
+        <div class="menu-item is-fav"><h3><span class="star">★</span>Picanha</h3></div>
+        <div class="menu-item is-fav"><h3><span class="star">★</span>Diafragma (uruguaio)</h3></div>
+        <div class="menu-item is-fav"><h3><span class="star">★</span>Costela Suína com Barbecue</h3></div>
+      </div>
+      <h4 class="menu-subgroup">Espetos</h4>
+      <div class="menu-items menu-items-compact">
+        <div class="menu-item"><h3>Espeto Bovino</h3></div>
+        <div class="menu-item"><h3>Espeto Frango</h3></div>
+        <div class="menu-item"><h3>Espeto Coração</h3></div>
+        <div class="menu-item"><h3>Espeto Linguiça Toscana</h3></div>
+        <div class="menu-item"><h3>Espeto Kafta</h3></div>
+        <div class="menu-item"><h3>Espeto Queijo Coalho</h3></div>
+        <div class="menu-item"><h3>Espeto Mussarela Defumada</h3></div>
+      </div>
+      <h4 class="menu-subgroup">Petiscos</h4>
+      <div class="menu-items menu-items-compact">
+        <div class="menu-item"><h3>Bolinho de Costela</h3></div>
+        <div class="menu-item"><h3>Batata Frita</h3></div>
+        <div class="menu-item"><h3>Polenta Palito</h3></div>
+        <div class="menu-item"><h3>Pão de Alho</h3></div>
+        <div class="menu-item"><h3>Legumes Grelhados</h3></div>
+      </div>
+      <h4 class="menu-subgroup">Acompanhamentos</h4>
+      <div class="menu-items menu-items-compact">
+        <div class="menu-item"><h3>Arroz Branco</h3></div>
+        <div class="menu-item"><h3>Farofa da Casa</h3></div>
+        <div class="menu-item"><h3>Vinagrete</h3></div>
+        <div class="menu-item"><h3>Feijão Fradinho</h3></div>
+        <div class="menu-item"><h3>Salada Simples</h3></div>
+        <div class="menu-item"><h3>Salada de Batata</h3></div>
+      </div>
+    </section>
+
+    <!-- HAMBÚRGUER -->
+    <section class="menu-panel" id="hamburguer">
+      <div class="menu-items">
+        <div class="menu-item"><h3>X-Burger</h3><p>Pão brioche, queijo mussarela e 160g de blend bovino</p></div>
+        <div class="menu-item"><h3>X-Burguer Salada</h3><p>Pão brioche, mussarela, alface, tomate, cebola roxa, 160g de blend bovino</p></div>
+        <div class="menu-item"><h3>X-Burguer Bacon</h3><p>Pão brioche, farofa de bacon, mussarela, 160g de blend bovino</p></div>
+        <div class="menu-item is-fav"><h3><span class="star">★</span>Burguer Melt</h3><p>Pão brioche, creme de cheddar, farofa de bacon e 160g de blend bovino</p></div>
+      </div>
+    </section>
+
+    <!-- BEBIDAS -->
+    <section class="menu-panel" id="bebidas">
+      <h4 class="menu-subgroup">Drinks e coquetéis</h4>
+      <div class="menu-items menu-items-compact">
+        <div class="menu-item"><h3>Caipirinha Velho Barreiro</h3></div>
+        <div class="menu-item"><h3>Caipirinha Saliníssima</h3></div>
+        <div class="menu-item"><h3>Caipirosca Smirnoff</h3></div>
+        <div class="menu-item"><h3>Caipirosca Absolut</h3></div>
+        <div class="menu-item"><h3>Caipirinha Boazinha</h3></div>
+        <div class="menu-item"><h3>Caipirinha Santo Grau</h3></div>
+        <div class="menu-item"><h3>Negroni</h3></div>
+        <div class="menu-item"><h3>Aperol Sprit</h3></div>
+        <div class="menu-item"><h3>Saquerinha</h3></div>
+        <div class="menu-item"><h3>Gin Tônica</h3></div>
+        <div class="menu-item"><h3>Batida de Côco</h3></div>
+        <div class="menu-item"><h3>Taça Espumante</h3></div>
+      </div>
+
+      <h4 class="menu-subgroup">Chopp &amp; cerveja</h4>
+      <div class="menu-items menu-items-compact">
+        <div class="menu-item"><h3>Long Neck Heineken c/s álcool</h3></div>
+        <div class="menu-item"><h3>Long Neck Heineken Ultra</h3></div>
+        <div class="menu-item"><h3>Long Neck Corona</h3></div>
+        <div class="menu-item"><h3>Long Neck Stella Gold</h3></div>
+        <div class="menu-item"><h3>Chopp Artesanal Filomena Pilsen (caneca)</h3></div>
+        <div class="menu-item"><h3>Chopp Artesanal Filomena IPA (caneca)</h3></div>
+        <div class="menu-item"><h3>Heineken 600ml</h3></div>
+        <div class="menu-item"><h3>Original 600ml</h3></div>
+        <div class="menu-item"><h3>Stella 600ml</h3></div>
+        <div class="menu-item"><h3>Malzbier</h3></div>
+      </div>
+
+      <h4 class="menu-subgroup">Whisky</h4>
+      <div class="menu-items menu-items-compact">
+        <div class="menu-item"><h3>Glenlivet 12 anos</h3></div>
+        <div class="menu-item"><h3>12 Black Label</h3></div>
+        <div class="menu-item"><h3>12 Chivas Regal</h3></div>
+        <div class="menu-item"><h3>12 Dewars</h3></div>
+        <div class="menu-item"><h3>12 Old Parr</h3></div>
+        <div class="menu-item"><h3>8 Cutty Sark</h3></div>
+        <div class="menu-item"><h3>8 Red Label</h3></div>
+        <div class="menu-item"><h3>Jack Daniels</h3></div>
+        <div class="menu-item"><h3>Jameson</h3></div>
+      </div>
+
+      <h4 class="menu-subgroup">Não alcoólicos</h4>
+      <div class="menu-items menu-items-compact">
+        <div class="menu-item"><h3>Água Mineral c/s gás</h3></div>
+        <div class="menu-item"><h3>Chá Leão</h3></div>
+        <div class="menu-item"><h3>Red Bull</h3></div>
+        <div class="menu-item"><h3>Refrigerante | Tônica | H2O</h3></div>
+        <div class="menu-item"><h3>Suco Del Vale Uva | Maracujá</h3></div>
+        <div class="menu-item"><h3>Jarra de Laranja | Limão</h3></div>
+        <div class="menu-item"><h3>Soda Italiana</h3><p>Maçã Verde | Framboesa | Limão Siciliano | Tangerina</p></div>
+      </div>
+
+      <h4 class="menu-subgroup">Cachaça e licores</h4>
+      <div class="menu-items menu-items-compact">
+        <div class="menu-item"><h3>Saliníssima MG</h3></div>
+        <div class="menu-item"><h3>Seleta MG</h3></div>
+        <div class="menu-item"><h3>Boazinha MG</h3></div>
+        <div class="menu-item"><h3>Bem Me Quer MG</h3></div>
+        <div class="menu-item"><h3>Weber Haus RS</h3></div>
+        <div class="menu-item"><h3>Anísio Santiago Havana MG</h3></div>
+        <div class="menu-item"><h3>Princesa Isabel ES</h3></div>
+        <div class="menu-item"><h3>Santo Grau Paraty RJ</h3></div>
+        <div class="menu-item"><h3>Licor 43</h3></div>
+        <div class="menu-item"><h3>Disaronno</h3></div>
+        <div class="menu-item"><h3>Fireball</h3></div>
+      </div>
+
+      <h4 class="menu-subgroup">Vinhos</h4>
+      <div class="menu-items menu-items-compact">
+        <div class="menu-item"><h3>DV Catena Malbec Cabernet</h3><p>Argentino</p></div>
+        <div class="menu-item"><h3>Miolo Reserva Cabernet</h3><p>Nacional</p></div>
+        <div class="menu-item"><h3>Casal Garcia Branco</h3><p>Portugal</p></div>
+        <div class="menu-item"><h3>Casillero Cabernet | Malbec</h3><p>Chile</p></div>
+        <div class="menu-item"><h3>Casillero Cabernet | Rosé</h3><p>Chile</p></div>
+        <div class="menu-item"><h3>Casillero Cabernet | Blanc</h3><p>Chile</p></div>
+        <div class="menu-item"><h3>Chac Chac Malbec 750ml</h3><p>Argentino</p></div>
+        <div class="menu-item"><h3>Trapiche Malbec</h3><p>Argentina</p></div>
+        <div class="menu-item"><h3>Don Luciano Tempranillo</h3><p>Espanhol</p></div>
+        <div class="menu-item"><h3>Vinho Taça 250ml — Casillero</h3></div>
+      </div>
+    </section>
+
+    <div class="center-cta">
+      <a href="https://wa.me/5513981247161?text=Ol%C3%A1!%20Vim%20pelo%20card%C3%A1pio%20do%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener" class="btn btn-primary btn-lg">💬 Pedir pelo WhatsApp</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <p class="footer-logo">
+        <svg class="brand-icon" viewBox="0 0 64 64" aria-hidden="true">
+          <path fill="#ff6b35" d="M32 6c-2 8-12 12-12 24a14 14 0 0 0 28 0c0-6-4-9-4-9s1 6-3 8c2-6-1-10-3-13-1 4-4 6-4 10-3-2-4-6-4-10-3 3-6 7-6 13-3-3-4-7-4-11 3-2 8-6 12-12z"/>
+          <path fill="#f4b942" d="M32 26c-1 4-5 6-5 11a6 6 0 0 0 12 0c0-3-2-4-2-4s.5 3-1.5 4c1-3-.5-5-1.5-6.5-.5 2-2 3-2 5-1.5-1-2-3-2-5-1.5 1.5-3 3.5-3 6-1.5-1.5-2-3.5-2-5.5 1.5-1 4-3 7-5z"/>
+        </svg>
+        À BRASILEIRA <span>Churrasco &amp; Cerveja</span>
+      </p>
+      <p>Rua Euclydes da Cunha, 189, Pompéia, Santos - SP, 11065-101</p>
+    </div>
+    <div class="footer-links">
+      <a href="tel:+5513981247161">(13) 98124-7161</a>
+      <a href="https://wa.me/5513981247161" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="index.html#local">Como chegar</a>
+    </div>
+    <p class="footer-copy">© <span id="year"></span> À Brasileira Churrasco e Cerveja. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/5513981247161?text=Ol%C3%A1!%20Vim%20pelo%20card%C3%A1pio%20do%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Pedir pelo WhatsApp">
+  <svg viewBox="0 0 32 32" width="28" height="28" fill="#fff"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.386.696 4.607 1.899 6.478L4 29l7.72-1.858A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.75a9.7 9.7 0 0 1-4.95-1.354l-.355-.21-4.584 1.103 1.127-4.463-.232-.366A9.7 9.7 0 0 1 5.75 15c0-5.652 4.6-10.25 10.251-10.25S26.25 9.348 26.25 15 21.653 24.75 16.001 24.75zm5.564-7.646c-.305-.153-1.802-.889-2.081-.99-.28-.102-.483-.153-.687.153-.203.305-.79.99-.968 1.193-.178.204-.356.229-.66.076-.305-.153-1.287-.474-2.452-1.513-.907-.809-1.519-1.809-1.697-2.114-.178-.305-.019-.47.134-.622.137-.137.305-.356.457-.534.153-.178.204-.305.305-.508.102-.204.05-.382-.025-.534-.076-.153-.687-1.656-.941-2.269-.248-.596-.5-.516-.687-.526-.178-.009-.382-.011-.585-.011-.204 0-.534.076-.814.382-.28.305-1.068 1.044-1.068 2.545 0 1.502 1.093 2.953 1.246 3.157.153.204 2.152 3.287 5.213 4.608.728.314 1.296.502 1.739.642.731.232 1.396.199 1.922.121.586-.088 1.802-.737 2.056-1.449.254-.712.254-1.322.178-1.449-.076-.127-.28-.204-.585-.356z"/></svg>
+</a>
+
+<script src="js/script.js"></script>
+<script src="js/menu.js"></script>
+</body>
+</html>
