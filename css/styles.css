@@ -143,6 +143,18 @@ h3 { font-size: 1.15rem; margin-bottom: 6px; }
   padding-bottom: 14px;
 }
 
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-icon {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+}
+
 .logo {
   font-family: var(--font-head);
   font-weight: 700;
@@ -290,6 +302,13 @@ h3 { font-size: 1.15rem; margin-bottom: 6px; }
   color: var(--text-muted);
   font-size: 0.88rem;
 }
+
+.hero-delivery {
+  margin-top: 22px;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+.hero-delivery strong { color: var(--text); }
 
 .scroll-cue {
   position: absolute;
@@ -512,6 +531,38 @@ h3 { font-size: 1.15rem; margin-bottom: 6px; }
   padding-top: 16px;
 }
 
+.delivery-note {
+  margin-top: 20px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.delivery-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.delivery-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: 1px solid var(--card-border);
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.delivery-badge:hover { transform: translateY(-2px); }
+
+.delivery-ifood { color: #ff5a5f; border-color: rgba(255,90,95,0.4); }
+.delivery-ifood:hover { border-color: #ff5a5f; }
+
+.delivery-keeta { color: var(--gold); border-color: rgba(244,185,66,0.4); }
+.delivery-keeta:hover { border-color: var(--gold); }
+
 .local-map { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--card-border); min-height: 320px; }
 .local-map iframe { width: 100%; height: 100%; min-height: 320px; border: 0; }
 
@@ -537,6 +588,9 @@ h3 { font-size: 1.15rem; margin-bottom: 6px; }
   gap: 20px;
 }
 .footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   font-family: var(--font-head);
   font-weight: 700;
   letter-spacing: 1px;
